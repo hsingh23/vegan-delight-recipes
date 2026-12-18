@@ -1,0 +1,9 @@
+{
+  "name": "vegan-delight-recipes",
+  "displayName": "Vegan Delight Recipes",
+  "version": "1.0.0",
+  "description": "Search home-cooked vegan recipes by dish or ingredient, read every step, and scale the amounts to the number of people eating.",
+  "author": { "name": "Harsh Singh" },
+  "logo": "assets/logo.png",
+  "suggestedPrompts": ["Find a vegan recipe that uses chickpeas", "Show me the rajma recipe for 8 people", "What vegan desserts can I make without baking?"]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "vegan-delight-recipes",
+  "version": "1.0.0",
+  "description": "Search vegan recipes by dish or ingredient, read them in full, and scale the amounts to any number of servings.",
+  "author": { "name": "Harsh Singh", "url": "https://vegandelight.stream" },
+  "homepage": "https://vegandelight.stream",
+  "license": "MIT",
+  "keywords": ["recipes", "vegan", "plant-based", "cooking", "indian"]
+}

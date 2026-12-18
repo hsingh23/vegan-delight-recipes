@@ -1,0 +1,7 @@
+{
+  "name": "vegan-delight-recipes",
+  "version": "1.0.0",
+  "description": "Search vegan recipes by dish or ingredient, read them in full, and scale the amounts to any number of servings.",
+  "mcpServers": { "vegan-delight-recipes": { "httpUrl": "https://vegandelight.stream/mcp/public" } },
+  "contextFileName": "GEMINI.md"
+}
