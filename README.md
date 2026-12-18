@@ -2,7 +2,7 @@
 
 Search the vegan recipes on [vegandelight.stream](https://vegandelight.stream) from Claude, Gemini CLI or any assistant that supports MCP. Find a dish by name or ingredient, read it in full, and change the amounts for the number of people you are cooking for. Indian and English ingredient names both work, so "chole" and "chickpeas" find the same curries.
 
-It only reads public recipes. There is no sign-in, and it can't change anything.
+Searching and reading need no sign-in. The site's approved editors can also sign in with Google to add, change and delete recipes; other accounts can't.
 
 ## Try asking
 
@@ -13,11 +13,12 @@ It only reads public recipes. There is no sign-in, and it can't change anything.
 ## Install
 
 - **Gemini CLI:** `gemini extensions install https://github.com/hsingh23/vegan-delight-recipes`
-- **Anything else:** add `https://vegandelight.stream/mcp/public` as an MCP server (Streamable HTTP, no sign-in)
+- **Anything else:** add `https://vegandelight.stream/mcp` as an MCP server (Streamable HTTP)
 
 ## Tools
 
 - `search_recipes`: search by dish, ingredient or category
 - `get_recipe`: one full recipe, scaled if you ask
+- `submit_recipe`, `update_recipe`, `delete_recipe`: for approved editors, after a Google sign-in
 
 [Privacy](https://vegandelight.stream/privacy) · [Terms](https://vegandelight.stream/terms)
