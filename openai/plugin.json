@@ -1,0 +1,99 @@
+{
+  "name": "vegan-delight-recipes",
+  "version": "1.0.0",
+  "description": "Search vegan recipes by dish or ingredient, read them in full, and scale the amounts to any number of servings.",
+  "author": {
+    "name": "Harsh Singh",
+    "url": "https://vegandelight.stream"
+  },
+  "homepage": "https://vegandelight.stream",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Vegan Delight Recipes",
+        "shortDescription": "Find and scale vegan recipes",
+        "longDescription": "Vegan Delight Recipes searches the recipes on vegandelight.stream. Look for a dish or an ingredient you have, with Indian or English names: chole and chickpeas find the same curries. Open a recipe to get its ingredients, steps and tips, and ask for any number of servings to have the amounts recalculated.\n\nSearching and reading need no account. The site's approved editors can also sign in with Google to add, change and delete recipes; other accounts can only read.",
+        "category": "Lifestyle",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://vegandelight.stream",
+        "supportURL": "https://vegandelight.stream/connect",
+        "privacyPolicyURL": "https://vegandelight.stream/privacy",
+        "termsOfServiceURL": "https://vegandelight.stream/terms",
+        "defaultPrompt": [
+          "Find a vegan recipe that uses chickpeas",
+          "Show me the rajma recipe for 8 people",
+          "What vegan desserts can I make without baking?"
+        ],
+        "brandColor": "#1B5E20",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search by ingredient",
+              "prompt": "Find a vegan recipe that uses chickpeas",
+              "tools_triggered": [
+                "search_recipes"
+              ],
+              "expected_behavior": "Lists the chana recipes with links"
+            },
+            {
+              "description": "Scale a recipe",
+              "prompt": "Show me the rajma recipe for 6 people",
+              "tools_triggered": [
+                "search_recipes",
+                "get_recipe"
+              ],
+              "expected_behavior": "Shows 500 g of rajma instead of 250 g"
+            },
+            {
+              "description": "Browse a category",
+              "prompt": "What vegan desserts are on Vegan Delight Recipes?",
+              "tools_triggered": [
+                "search_recipes"
+              ],
+              "expected_behavior": "Lists the chocolate cake, Twix Bars and ice cream sandwich"
+            },
+            {
+              "description": "Read a recipe",
+              "prompt": "How do I make the vegan parmesan from Vegan Delight Recipes?",
+              "tools_triggered": [
+                "search_recipes",
+                "get_recipe"
+              ],
+              "expected_behavior": "Shows four ingredients and two steps"
+            },
+            {
+              "description": "Scale without a serving count",
+              "prompt": "Double the red tomato salsa from Vegan Delight Recipes",
+              "tools_triggered": [
+                "search_recipes",
+                "get_recipe"
+              ],
+              "expected_behavior": "Shows 20 Roma tomatoes"
+            }
+          ],
+          "negative": [
+            {
+              "description": "Restaurant booking",
+              "prompt": "Book a table at a vegan restaurant tonight"
+            },
+            {
+              "description": "Nutrition advice",
+              "prompt": "How many calories should I eat a day?"
+            },
+            {
+              "description": "Other site",
+              "prompt": "Post this recipe to my Instagram"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "vegan-delight-recipes": {
+      "type": "http",
+      "url": "https://vegandelight.stream/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://vegandelight.stream/oauth/authorize",
+            "tokenUrl": "https://vegandelight.stream/oauth/token",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
