@@ -1,1 +1,1 @@
-Use search_recipes to find vegan recipes by dish, ingredient or category, then get_recipe to read one. Pass `servings` to scale the amounts. Give the recipe's link with the answer, and don't add amounts the recipe leaves out.
+Use search_recipes to find vegan recipes by dish, ingredient or category, then get_recipe to read one. Pass `servings` for a number of people, or `multiplier` when the recipe has no serving count; `servings` changes nothing there. Give the recipe's link with the answer, and don't add amounts the recipe leaves out.
